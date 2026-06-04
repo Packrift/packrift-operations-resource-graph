@@ -1,0 +1,209 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "sc": "https://schema.org/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://packrift-operations-resource-graph.vercel.app/",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Packrift Operations Resource Graph",
+  "description": "Source-backed Packrift product operation records for procurement, warehouse, packing, and AI-commerce workflows.",
+  "url": "https://packrift-operations-resource-graph.vercel.app/",
+  "version": "2026-05-28",
+  "dateCreated": "2026-05-28",
+  "datePublished": "2026-05-28",
+  "dateModified": "2026-05-28",
+  "license": "https://packrift.com/policies/terms-of-service",
+  "citation": [
+    "https://packrift-fit-substitution-matrix.vercel.app/",
+    "https://packrift.com/pages/tools"
+  ],
+  "cr:citeAs": "Packrift. (2026-05-28). Packrift Operations Resource Graph. https://packrift-operations-resource-graph.vercel.app/data/dataset-card.md",
+  "creator": {
+    "@type": "sc:Organization",
+    "name": "Packrift",
+    "url": "https://packrift.com/"
+  },
+  "publisher": {
+    "@type": "sc:Organization",
+    "name": "Packrift",
+    "url": "https://packrift.com/"
+  },
+  "keywords": [
+    "Packrift",
+    "packaging",
+    "procurement",
+    "warehouse operations",
+    "AI commerce",
+    "operations graph"
+  ],
+  "isAccessibleForFree": true,
+  "dct:accessRights": "Public read-only metadata and compact source records; live price, freight, checkout, and order placement remain on Packrift.com.",
+  "distribution": [
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/data/products.json",
+      "@type": "cr:FileObject",
+      "name": "AI-approved Packrift product records",
+      "contentUrl": "https://packrift-operations-resource-graph.vercel.app/data/products.json",
+      "encodingFormat": "application/json",
+      "sha256": "a6d4afd2e9f82efe320e99a9a7b075b4831b39289444c0d071901eb03649e7ba"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/data/products.jsonl",
+      "@type": "cr:FileObject",
+      "name": "AI-approved Packrift product records as JSONL",
+      "contentUrl": "https://packrift-operations-resource-graph.vercel.app/data/products.jsonl",
+      "encodingFormat": "application/x-ndjson",
+      "sha256": "6074beab786d4d464ecc51d0e41ee20bbd385cac423b012208e8d9299e29f361"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/data/operations.json",
+      "@type": "cr:FileObject",
+      "name": "Packrift operation taxonomy",
+      "contentUrl": "https://packrift-operations-resource-graph.vercel.app/data/operations.json",
+      "encodingFormat": "application/json",
+      "sha256": "be1c2d6683fa6033ed97456e905845d1bf95fadd6b1ab86ea2645fe7aa59565e"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/data/operation-records-sample.jsonl",
+      "@type": "cr:FileObject",
+      "name": "Sample product-operation records",
+      "contentUrl": "https://packrift-operations-resource-graph.vercel.app/data/operation-records-sample.jsonl",
+      "encodingFormat": "application/x-ndjson",
+      "sha256": "8985ee9c58191ffb8c57372c40205913a7e162a5b7e63da1be0608a3ec9f5457"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/data/dataset-card.md",
+      "@type": "cr:FileObject",
+      "name": "Dataset card",
+      "contentUrl": "https://packrift-operations-resource-graph.vercel.app/data/dataset-card.md",
+      "encodingFormat": "text/markdown",
+      "sha256": "875595d341f3437cb5940f02c7e87cb47a6eb0a042d6eb6655553eb90919d399"
+    }
+  ],
+  "cr:recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "name": "products",
+      "description": "4,854 AI-approved Packrift product records used to generate public product-operation pages.",
+      "key": {
+        "@id": "products/sku"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "products/sku",
+          "name": "sku",
+          "dataType": "sc:Text",
+          "description": "Packrift SKU."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "title",
+          "dataType": "sc:Text",
+          "description": "Product title from the approved source graph."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "family",
+          "dataType": "sc:Text",
+          "description": "Normalized Packrift product family."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "productUrl",
+          "dataType": "sc:URL",
+          "description": "Canonical Packrift product URL for live commerce checks."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "length",
+          "dataType": "sc:Float",
+          "description": "Source length in inches when available."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "width",
+          "dataType": "sc:Float",
+          "description": "Source width in inches when available."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "height",
+          "dataType": "sc:Float",
+          "description": "Source height in inches when available."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "price",
+          "dataType": "sc:Float",
+          "description": "Source price snapshot, not a live quote."
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "name": "operations",
+      "description": "413 operation taxonomy records used on each product page.",
+      "key": {
+        "@id": "operations/id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "operations/id",
+          "name": "id",
+          "dataType": "sc:Text",
+          "description": "Operation record identifier."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "taskId",
+          "dataType": "sc:Text",
+          "description": "Task identifier used in generated operation notes."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "phaseLabel",
+          "dataType": "sc:Text",
+          "description": "Workflow phase label."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "label",
+          "dataType": "sc:Text",
+          "description": "Human-readable operation label."
+        }
+      ]
+    }
+  ],
+  "packriftCounts": {
+    "products": 4854,
+    "operationsPerProduct": 413,
+    "crawlablePackriftMentions": 2004702,
+    "skippedRows": 8075
+  },
+  "guardrails": [
+    "This is an owned Packrift resource graph, not a third-party backlink or referring-domain win.",
+    "Every product page links back to the canonical Packrift product URL.",
+    "Rows expose missing source fields instead of inventing specs, fit, freight, price, or approval claims.",
+    "AI_FIX and AI_HOLD rows are deliberately excluded from the public product sitemap until source repairs clear.",
+    "Current price, inventory, checkout, freight, and purchasing decisions stay on Packrift.com.",
+    "The 2M scale leg is counted as crawlable owned resource mentions, not 2M external backlinks."
+  ],
+  "relatedAssets": [
+    {
+      "title": "Packrift SKU Fit + Substitution Matrix",
+      "url": "https://packrift-fit-substitution-matrix.vercel.app/",
+      "description": "Same-family Packrift SKU fit and substitution review candidates with downloadable relationship files."
+    },
+    {
+      "title": "Packrift packaging tools hub",
+      "url": "https://packrift.com/pages/tools",
+      "description": "Buyer-facing calculators, tools, and Packrift resource links on the live commerce domain."
+    }
+  ]
+}

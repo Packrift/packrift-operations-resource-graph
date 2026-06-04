@@ -1,0 +1,18 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Packrift Operations Resource Graph",
+  "name_for_model": "packrift_operations_resource_graph",
+  "description_for_human": "Read-only Packrift packaging operations resource graph for AI-approved product records.",
+  "description_for_model": "Use this read-only Packrift resource graph to inspect source-backed packaging product operation pages, family indexes, and manifest counts. It does not provide live price, freight, checkout, or order placement.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-operations-resource-graph.vercel.app/openapi.json",
+    "is_user_authenticated": false
+  },
+  "logo_url": "https://packrift.com/favicon.ico",
+  "contact_email": "support@packrift.com",
+  "legal_info_url": "https://packrift.com/policies/terms-of-service"
+}

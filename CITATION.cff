@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this Packrift resource graph, cite the public dataset card and Packrift source URL."
+title: "Packrift Operations Resource Graph"
+type: dataset
+authors:
+  - name: "Packrift"
+    website: "https://packrift.com/"
+date-released: "2026-05-28"
+url: "https://packrift-operations-resource-graph.vercel.app/"
+abstract: "Source-backed Packrift product operation records for procurement, warehouse, packing, and AI-commerce workflows."
+keywords:
+  - packaging
+  - procurement
+  - warehouse operations
+  - AI commerce
+  - Packrift
+references:
+  - type: dataset
+    title: "Packrift SKU Fit + Substitution Matrix"
+    url: "https://packrift-fit-substitution-matrix.vercel.app/"
+  - type: dataset
+    title: "Packrift packaging tools hub"
+    url: "https://packrift.com/pages/tools"

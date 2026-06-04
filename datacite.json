@@ -1,0 +1,64 @@
+{
+  "data": {
+    "type": "dois",
+    "attributes": {
+      "event": "draft",
+      "titles": [
+        {
+          "title": "Packrift Operations Resource Graph"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Packrift",
+          "nameType": "Organizational"
+        }
+      ],
+      "publisher": "Packrift",
+      "publicationYear": 2026,
+      "types": {
+        "resourceTypeGeneral": "Dataset",
+        "resourceType": "Operations resource graph"
+      },
+      "url": "https://packrift-operations-resource-graph.vercel.app/",
+      "descriptions": [
+        {
+          "descriptionType": "Abstract",
+          "description": "Source-backed Packrift product operation records for procurement, warehouse, packing, and AI-commerce workflows."
+        }
+      ],
+      "subjects": [
+        {
+          "subject": "Packaging procurement"
+        },
+        {
+          "subject": "AI commerce"
+        },
+        {
+          "subject": "Warehouse operations"
+        },
+        {
+          "subject": "Product catalog quality"
+        }
+      ],
+      "relatedIdentifiers": [
+        {
+          "relatedIdentifier": "https://packrift-fit-substitution-matrix.vercel.app/",
+          "relatedIdentifierType": "URL",
+          "relationType": "IsSupplementedBy"
+        },
+        {
+          "relatedIdentifier": "https://packrift.com/pages/tools",
+          "relatedIdentifierType": "URL",
+          "relationType": "IsSupplementedBy"
+        }
+      ],
+      "rightsList": [
+        {
+          "rights": "Packrift Terms of Service; separate open-data license not yet asserted",
+          "rightsUri": "https://packrift.com/policies/terms-of-service"
+        }
+      ]
+    }
+  }
+}

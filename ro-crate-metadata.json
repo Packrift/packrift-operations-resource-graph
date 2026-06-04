@@ -1,0 +1,170 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.1/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.1"
+      },
+      "about": {
+        "@id": "https://packrift-operations-resource-graph.vercel.app/"
+      }
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/",
+      "@type": [
+        "Dataset",
+        "WebSite"
+      ],
+      "name": "Packrift Operations Resource Graph",
+      "description": "Source-backed Packrift product operation records for procurement, warehouse, packing, and AI-commerce workflows.",
+      "datePublished": "2026-05-28",
+      "publisher": {
+        "@id": "https://packrift.com/#organization"
+      },
+      "hasPart": [
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/data/products.json"
+        },
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/data/products.jsonl"
+        },
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/data/operations.json"
+        },
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/data/operation-records-sample.jsonl"
+        },
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/data/dataset-card.md"
+        },
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/metadata.json"
+        },
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/datapackage.json"
+        },
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/ro-crate-metadata.json"
+        },
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/dcat.jsonld"
+        },
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/datacite.json"
+        },
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/CITATION.cff"
+        },
+        {
+          "@id": "https://packrift-operations-resource-graph.vercel.app/checksums.sha256"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://packrift-fit-substitution-matrix.vercel.app/"
+        },
+        {
+          "@id": "https://packrift.com/pages/tools"
+        }
+      ]
+    },
+    {
+      "@id": "https://packrift.com/#organization",
+      "@type": "Organization",
+      "name": "Packrift",
+      "url": "https://packrift.com/"
+    },
+    {
+      "@id": "https://packrift-fit-substitution-matrix.vercel.app/",
+      "@type": [
+        "Dataset",
+        "CreativeWork"
+      ],
+      "name": "Packrift SKU Fit + Substitution Matrix",
+      "description": "Same-family Packrift SKU fit and substitution review candidates with downloadable relationship files."
+    },
+    {
+      "@id": "https://packrift.com/pages/tools",
+      "@type": [
+        "Dataset",
+        "CreativeWork"
+      ],
+      "name": "Packrift packaging tools hub",
+      "description": "Buyer-facing calculators, tools, and Packrift resource links on the live commerce domain."
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/data/products.json",
+      "@type": "File",
+      "name": "AI-approved Packrift product records",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/data/products.jsonl",
+      "@type": "File",
+      "name": "AI-approved Packrift product records as JSONL",
+      "encodingFormat": "application/x-ndjson"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/data/operations.json",
+      "@type": "File",
+      "name": "Packrift operation taxonomy",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/data/operation-records-sample.jsonl",
+      "@type": "File",
+      "name": "Sample product-operation records",
+      "encodingFormat": "application/x-ndjson"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/data/dataset-card.md",
+      "@type": "File",
+      "name": "Dataset card",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/metadata.json",
+      "@type": "File",
+      "name": "MLCommons Croissant 1.1 metadata",
+      "encodingFormat": "application/ld+json; profile=\"http://mlcommons.org/croissant/1.1\""
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/datapackage.json",
+      "@type": "File",
+      "name": "Frictionless Data Package metadata",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/ro-crate-metadata.json",
+      "@type": "File",
+      "name": "RO-Crate metadata",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/dcat.jsonld",
+      "@type": "File",
+      "name": "DCAT JSON-LD metadata",
+      "encodingFormat": "application/ld+json"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/datacite.json",
+      "@type": "File",
+      "name": "DataCite-ready metadata",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/CITATION.cff",
+      "@type": "File",
+      "name": "Citation metadata",
+      "encodingFormat": "text/plain"
+    },
+    {
+      "@id": "https://packrift-operations-resource-graph.vercel.app/checksums.sha256",
+      "@type": "File",
+      "name": "SHA-256 checksums",
+      "encodingFormat": "text/plain"
+    }
+  ]
+}

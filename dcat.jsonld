@@ -1,0 +1,104 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "vcard": "http://www.w3.org/2006/vcard/ns#"
+  },
+  "@id": "https://packrift-operations-resource-graph.vercel.app/",
+  "@type": "dcat:Dataset",
+  "dct:title": "Packrift Operations Resource Graph",
+  "dct:description": "Source-backed Packrift product operation records for procurement, warehouse, packing, and AI-commerce workflows.",
+  "dct:publisher": {
+    "@id": "https://packrift.com/#organization",
+    "@type": "foaf:Organization",
+    "foaf:name": "Packrift"
+  },
+  "dct:modified": "2026-05-28",
+  "dct:relation": [
+    "https://packrift-fit-substitution-matrix.vercel.app/",
+    "https://packrift.com/pages/tools"
+  ],
+  "dcat:keyword": [
+    "Packrift",
+    "packaging",
+    "procurement",
+    "warehouse",
+    "AI commerce",
+    "operations graph"
+  ],
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "AI-approved Packrift product records",
+      "dcat:mediaType": "application/json",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/data/products.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "AI-approved Packrift product records as JSONL",
+      "dcat:mediaType": "application/x-ndjson",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/data/products.jsonl"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Packrift operation taxonomy",
+      "dcat:mediaType": "application/json",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/data/operations.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Sample product-operation records",
+      "dcat:mediaType": "application/x-ndjson",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/data/operation-records-sample.jsonl"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Dataset card",
+      "dcat:mediaType": "text/markdown",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/data/dataset-card.md"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "MLCommons Croissant 1.1 metadata",
+      "dcat:mediaType": "application/ld+json; profile=\"http://mlcommons.org/croissant/1.1\"",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/metadata.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Frictionless Data Package metadata",
+      "dcat:mediaType": "application/json",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/datapackage.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "RO-Crate metadata",
+      "dcat:mediaType": "application/json",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/ro-crate-metadata.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "DCAT JSON-LD metadata",
+      "dcat:mediaType": "application/ld+json",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/dcat.jsonld"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "DataCite-ready metadata",
+      "dcat:mediaType": "application/json",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/datacite.json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Citation metadata",
+      "dcat:mediaType": "text/plain",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/CITATION.cff"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "SHA-256 checksums",
+      "dcat:mediaType": "text/plain",
+      "dcat:downloadURL": "https://packrift-operations-resource-graph.vercel.app/checksums.sha256"
+    }
+  ]
+}

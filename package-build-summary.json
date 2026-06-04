@@ -1,0 +1,38 @@
+{
+  "boundary": "Already-public app source, public data, and public generated sidecars only; private/local/deploy/proof artifacts excluded.",
+  "count_treatment": {
+    "do_not_count_separately": [
+      "raw files",
+      "API views",
+      "README views",
+      "browser duplicate views",
+      "already-counted live Operations Resource Graph routes",
+      "Operations Resource Graph Gateway source package",
+      "sitemap URLs",
+      "live sidecars",
+      "IndexNow receipts",
+      "Wayback captures",
+      "Packrift.com product pages",
+      "local package folder"
+    ],
+    "github_repo": "count as one verified third-party source surface after public GitHub readback passes",
+    "software_heritage": "count as one verified non-GitHub archive/source surface only after succeeded/full with non-null snapshot"
+  },
+  "counts": {
+    "crawlable_packrift_mentions": 2004702,
+    "crawlable_resource_pages": 4854,
+    "operation_records": 413,
+    "product_records": 4854,
+    "sample_html_files": 5,
+    "sitemap_unique_urls": 4893,
+    "sitemap_urls": 4893,
+    "skipped_rows": 8075,
+    "source_rows": 12929
+  },
+  "generated_at": "2026-06-04T06:02:36.883022+00:00",
+  "package": "Packrift Operations Resource Graph Public Source",
+  "repo_url": "https://github.com/Packrift/packrift-operations-resource-graph",
+  "source_label": "Packrift public product specification graph snapshot (AI-approved rows only)",
+  "source_site": "https://packrift-operations-resource-graph.vercel.app/",
+  "validation_receipt": "package-validation-2026-06-04-0602-UTC.json"
+}

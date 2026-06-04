@@ -1,0 +1,372 @@
+{
+  "checks": {
+    "checksum_entries": 31,
+    "data_counts": {
+      "operations": 413,
+      "products": 4854
+    },
+    "excluded_artifact_hits": [],
+    "expected_checksum_entries": 31,
+    "file_count_excluding_git": 33,
+    "files": [
+      ".gitignore",
+      ".nojekyll",
+      "CITATION.cff",
+      "README.md",
+      "agent-manifest.json",
+      "ai-plugin.json",
+      "api/app.js",
+      "checksums.sha256",
+      "data/dataset-card.md",
+      "data/manifest.json",
+      "data/operation-records-sample.jsonl",
+      "data/operations.json",
+      "data/products.json",
+      "data/products.jsonl",
+      "datacite.json",
+      "datapackage.json",
+      "dcat.jsonld",
+      "llms.txt",
+      "metadata.json",
+      "openapi.json",
+      "openapi.yaml",
+      "package-build-summary.json",
+      "package-validation-2026-06-04-0602-UTC.json",
+      "public-checksums.sha256",
+      "ro-crate-metadata.json",
+      "robots.txt",
+      "samples/families.html",
+      "samples/family-boxes.html",
+      "samples/operations.html",
+      "samples/product-1066.html",
+      "samples/root.html",
+      "sitemap.xml",
+      "vercel.json"
+    ],
+    "live_byte_parity": {
+      "CITATION.cff": {
+        "bytes": 809,
+        "content_type": "text/plain; charset=utf-8",
+        "live_sha256": "ef696e6855cf53dac75b974a7488c0a84974d56ccf2dd43b1b6f4970c8bfc24b",
+        "local_sha256": "ef696e6855cf53dac75b974a7488c0a84974d56ccf2dd43b1b6f4970c8bfc24b",
+        "matches": true,
+        "path": "/CITATION.cff",
+        "status": 200
+      },
+      "agent-manifest.json": {
+        "bytes": 4732,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "cd357f5654ba1557ed9c14501a193405751d1ac4e27d1743ac783bb879f63fba",
+        "local_sha256": "cd357f5654ba1557ed9c14501a193405751d1ac4e27d1743ac783bb879f63fba",
+        "matches": true,
+        "path": "/agent-manifest.json",
+        "status": 200
+      },
+      "ai-plugin.json": {
+        "bytes": 857,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "6cb17aab7632d66a9752ad6c47753b34118f095f985cf4c3bcaf7e9bccc253f8",
+        "local_sha256": "6cb17aab7632d66a9752ad6c47753b34118f095f985cf4c3bcaf7e9bccc253f8",
+        "matches": true,
+        "path": "/.well-known/ai-plugin.json",
+        "status": 200
+      },
+      "data/dataset-card.md": {
+        "bytes": 3340,
+        "content_type": "text/markdown; charset=utf-8",
+        "live_sha256": "875595d341f3437cb5940f02c7e87cb47a6eb0a042d6eb6655553eb90919d399",
+        "local_sha256": "875595d341f3437cb5940f02c7e87cb47a6eb0a042d6eb6655553eb90919d399",
+        "matches": true,
+        "path": "/data/dataset-card.md",
+        "status": 200
+      },
+      "data/manifest.json": {
+        "bytes": 1828,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "b7a88a7882f0d4a3372aea1c8840a242d198b824155013cb489d4f89d779f437",
+        "local_sha256": "b7a88a7882f0d4a3372aea1c8840a242d198b824155013cb489d4f89d779f437",
+        "matches": true,
+        "path": "/data/manifest.json",
+        "status": 200
+      },
+      "data/operation-records-sample.jsonl": {
+        "bytes": 5840977,
+        "content_type": "application/x-ndjson; charset=utf-8",
+        "live_sha256": "8985ee9c58191ffb8c57372c40205913a7e162a5b7e63da1be0608a3ec9f5457",
+        "local_sha256": "8985ee9c58191ffb8c57372c40205913a7e162a5b7e63da1be0608a3ec9f5457",
+        "matches": true,
+        "path": "/data/operation-records-sample.jsonl",
+        "status": 200
+      },
+      "data/operations.json": {
+        "bytes": 178346,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "be1c2d6683fa6033ed97456e905845d1bf95fadd6b1ab86ea2645fe7aa59565e",
+        "local_sha256": "be1c2d6683fa6033ed97456e905845d1bf95fadd6b1ab86ea2645fe7aa59565e",
+        "matches": true,
+        "path": "/data/operations.json",
+        "status": 200
+      },
+      "data/products.json": {
+        "bytes": 4116733,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "6869aab6ef86ace6f640aca2fccc0e0ddc5f2e322d4347e8808b883495a9d48f",
+        "local_sha256": "6869aab6ef86ace6f640aca2fccc0e0ddc5f2e322d4347e8808b883495a9d48f",
+        "matches": true,
+        "path": "/data/products.json",
+        "status": 200
+      },
+      "data/products.jsonl": {
+        "bytes": 4116732,
+        "content_type": "application/x-ndjson; charset=utf-8",
+        "live_sha256": "6074beab786d4d464ecc51d0e41ee20bbd385cac423b012208e8d9299e29f361",
+        "local_sha256": "6074beab786d4d464ecc51d0e41ee20bbd385cac423b012208e8d9299e29f361",
+        "matches": true,
+        "path": "/data/products.jsonl",
+        "status": 200
+      },
+      "datacite.json": {
+        "bytes": 1704,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "e268ba4196a4236c85614e2cb3dfdc8749737f2f240af0ee2cc4f1fafb68d638",
+        "local_sha256": "e268ba4196a4236c85614e2cb3dfdc8749737f2f240af0ee2cc4f1fafb68d638",
+        "matches": true,
+        "path": "/datacite.json",
+        "status": 200
+      },
+      "datapackage.json": {
+        "bytes": 2762,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "503604813a8fb037d3fe51595dbc4f99e72571df3c945bf6139b2e4c99c424e5",
+        "local_sha256": "503604813a8fb037d3fe51595dbc4f99e72571df3c945bf6139b2e4c99c424e5",
+        "matches": true,
+        "path": "/datapackage.json",
+        "status": 200
+      },
+      "dcat.jsonld": {
+        "bytes": 3900,
+        "content_type": "application/ld+json; charset=utf-8",
+        "live_sha256": "c9745b201b257ce2d306ec2a1c9f739468ef08eb333543e110415e973a77ae70",
+        "local_sha256": "c9745b201b257ce2d306ec2a1c9f739468ef08eb333543e110415e973a77ae70",
+        "matches": true,
+        "path": "/dcat.jsonld",
+        "status": 200
+      },
+      "llms.txt": {
+        "bytes": 2685,
+        "content_type": "text/plain; charset=utf-8",
+        "live_sha256": "120202edc02f473b14271fbe4ae2f2ab9fffbe3b264f8326ede4944f64634ee4",
+        "local_sha256": "120202edc02f473b14271fbe4ae2f2ab9fffbe3b264f8326ede4944f64634ee4",
+        "matches": true,
+        "path": "/llms.txt",
+        "status": 200
+      },
+      "metadata.json": {
+        "bytes": 7704,
+        "content_type": "application/ld+json; profile=\"http://mlcommons.org/croissant/1.1\"; charset=utf-8",
+        "live_sha256": "2ccb800ad9e5129e09c1aa9492cd9335b2ce11c077b715d82190503efb458eee",
+        "local_sha256": "2ccb800ad9e5129e09c1aa9492cd9335b2ce11c077b715d82190503efb458eee",
+        "matches": true,
+        "path": "/metadata.json",
+        "status": 200
+      },
+      "openapi.json": {
+        "bytes": 5046,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "0e6681051045c824776d6d60a9dce3f8ec93bf2c57dd264b0d0cb7f01a13e6bd",
+        "local_sha256": "0e6681051045c824776d6d60a9dce3f8ec93bf2c57dd264b0d0cb7f01a13e6bd",
+        "matches": true,
+        "path": "/openapi.json",
+        "status": 200
+      },
+      "openapi.yaml": {
+        "bytes": 2754,
+        "content_type": "application/yaml; charset=utf-8",
+        "live_sha256": "f9cac9bb3648c10d854f6e563bc7559b04335acd7fee2bcf6cbde45829742d45",
+        "local_sha256": "f9cac9bb3648c10d854f6e563bc7559b04335acd7fee2bcf6cbde45829742d45",
+        "matches": true,
+        "path": "/openapi.yaml",
+        "status": 200
+      },
+      "public-checksums.sha256": {
+        "bytes": 1033,
+        "content_type": "text/plain; charset=utf-8",
+        "live_sha256": "63c79d54e00e17ee9cf5708e1319e49ca952f96ed1c855d6100297c37400c357",
+        "local_sha256": "63c79d54e00e17ee9cf5708e1319e49ca952f96ed1c855d6100297c37400c357",
+        "matches": true,
+        "path": "/checksums.sha256",
+        "status": 200
+      },
+      "ro-crate-metadata.json": {
+        "bytes": 5732,
+        "content_type": "application/json; charset=utf-8",
+        "live_sha256": "142aef63cfda2dc1065dee57cf19ba33619dc69bbc342ff58e063c6b11426d13",
+        "local_sha256": "142aef63cfda2dc1065dee57cf19ba33619dc69bbc342ff58e063c6b11426d13",
+        "matches": true,
+        "path": "/ro-crate-metadata.json",
+        "status": 200
+      },
+      "robots.txt": {
+        "bytes": 267,
+        "content_type": "text/plain; charset=utf-8",
+        "live_sha256": "11cf2173c96a747ad370b24767397ea30f709fc83fddcbb9a9d8b78a5c0235b9",
+        "local_sha256": "11cf2173c96a747ad370b24767397ea30f709fc83fddcbb9a9d8b78a5c0235b9",
+        "matches": true,
+        "path": "/robots.txt",
+        "status": 200
+      },
+      "samples/families.html": {
+        "bytes": 3966,
+        "content_type": "text/html; charset=utf-8",
+        "live_sha256": "bd9deb1ed16162d86b5412efc6bb35b66f2ffe7e95c2cb3e066a484dabd98a65",
+        "local_sha256": "bd9deb1ed16162d86b5412efc6bb35b66f2ffe7e95c2cb3e066a484dabd98a65",
+        "matches": true,
+        "path": "/families",
+        "status": 200
+      },
+      "samples/family-boxes.html": {
+        "bytes": 176488,
+        "content_type": "text/html; charset=utf-8",
+        "live_sha256": "eb1e7b31168cf6f4a890e6348c6e1b290a71488396a8c93d4e99a12c6bfaedae",
+        "local_sha256": "eb1e7b31168cf6f4a890e6348c6e1b290a71488396a8c93d4e99a12c6bfaedae",
+        "matches": true,
+        "path": "/families/boxes",
+        "status": 200
+      },
+      "samples/operations.html": {
+        "bytes": 120307,
+        "content_type": "text/html; charset=utf-8",
+        "live_sha256": "6a74bf4bbdee689a91c3f64f7e37b3d0b62ba8d3b3397de87ddf3909be661a79",
+        "local_sha256": "6a74bf4bbdee689a91c3f64f7e37b3d0b62ba8d3b3397de87ddf3909be661a79",
+        "matches": true,
+        "path": "/operations",
+        "status": 200
+      },
+      "samples/product-1066.html": {
+        "bytes": 111656,
+        "content_type": "text/html; charset=utf-8",
+        "live_sha256": "f8e199072700419e8783661048fc3c94ab6e96950cd869bcf6860e703bef638b",
+        "local_sha256": "f8e199072700419e8783661048fc3c94ab6e96950cd869bcf6860e703bef638b",
+        "matches": true,
+        "path": "/products/1066-10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle",
+        "status": 200
+      },
+      "samples/root.html": {
+        "bytes": 13911,
+        "content_type": "text/html; charset=utf-8",
+        "live_sha256": "bc750630c9ee55371aa84a9ef43ecd34f2d9135b23b4b169171b8811e02d62ee",
+        "local_sha256": "bc750630c9ee55371aa84a9ef43ecd34f2d9135b23b4b169171b8811e02d62ee",
+        "matches": true,
+        "path": "/",
+        "status": 200
+      },
+      "sitemap.xml": {
+        "bytes": 912936,
+        "content_type": "application/xml; charset=utf-8",
+        "live_sha256": "3a2bcb416bd66270c8500da09e254851b64ff25a05486db02ba9c921b4f9a25e",
+        "local_sha256": "3a2bcb416bd66270c8500da09e254851b64ff25a05486db02ba9c921b4f9a25e",
+        "matches": true,
+        "path": "/sitemap.xml",
+        "status": 200
+      }
+    },
+    "local_render_parity": {
+      "/": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "samples/root.html",
+        "package_sha256": "bc750630c9ee55371aa84a9ef43ecd34f2d9135b23b4b169171b8811e02d62ee",
+        "render_sha256": "bc750630c9ee55371aa84a9ef43ecd34f2d9135b23b4b169171b8811e02d62ee",
+        "statusCode": 200
+      },
+      "/data/manifest.json": {
+        "byte_match": false,
+        "normalization": "json",
+        "normalized_match": true,
+        "package_file": "data/manifest.json",
+        "package_sha256": "b7a88a7882f0d4a3372aea1c8840a242d198b824155013cb489d4f89d779f437",
+        "render_sha256": "75dc818ddf9e735a968f6229f33ea6e51845b3d95405e2d06b8064f76e5a718e",
+        "statusCode": 200
+      },
+      "/datapackage.json": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "datapackage.json",
+        "package_sha256": "503604813a8fb037d3fe51595dbc4f99e72571df3c945bf6139b2e4c99c424e5",
+        "render_sha256": "503604813a8fb037d3fe51595dbc4f99e72571df3c945bf6139b2e4c99c424e5",
+        "statusCode": 200
+      },
+      "/families/boxes": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "samples/family-boxes.html",
+        "package_sha256": "eb1e7b31168cf6f4a890e6348c6e1b290a71488396a8c93d4e99a12c6bfaedae",
+        "render_sha256": "eb1e7b31168cf6f4a890e6348c6e1b290a71488396a8c93d4e99a12c6bfaedae",
+        "statusCode": 200
+      },
+      "/metadata.json": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "metadata.json",
+        "package_sha256": "2ccb800ad9e5129e09c1aa9492cd9335b2ce11c077b715d82190503efb458eee",
+        "render_sha256": "2ccb800ad9e5129e09c1aa9492cd9335b2ce11c077b715d82190503efb458eee",
+        "statusCode": 200
+      },
+      "/operations": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "samples/operations.html",
+        "package_sha256": "6a74bf4bbdee689a91c3f64f7e37b3d0b62ba8d3b3397de87ddf3909be661a79",
+        "render_sha256": "6a74bf4bbdee689a91c3f64f7e37b3d0b62ba8d3b3397de87ddf3909be661a79",
+        "statusCode": 200
+      },
+      "/products/1066-10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "samples/product-1066.html",
+        "package_sha256": "f8e199072700419e8783661048fc3c94ab6e96950cd869bcf6860e703bef638b",
+        "render_sha256": "f8e199072700419e8783661048fc3c94ab6e96950cd869bcf6860e703bef638b",
+        "statusCode": 200
+      },
+      "/sitemap.xml": {
+        "byte_match": true,
+        "normalization": "none",
+        "normalized_match": true,
+        "package_file": "sitemap.xml",
+        "package_sha256": "3a2bcb416bd66270c8500da09e254851b64ff25a05486db02ba9c921b4f9a25e",
+        "render_sha256": "3a2bcb416bd66270c8500da09e254851b64ff25a05486db02ba9c921b4f9a25e",
+        "statusCode": 200
+      }
+    },
+    "manifest": {
+      "crawlablePackriftMentions": 2004702,
+      "crawlableResourcePages": 4854,
+      "operations": 413,
+      "products": 4854,
+      "skippedRows": 8075,
+      "sourceGraph": "Packrift public product specification graph snapshot (AI-approved rows only)"
+    },
+    "missing_required_files": [],
+    "private_marker_hits": [],
+    "private_marker_scan_excluded_files": [
+      "package-validation-2026-06-04-0602-UTC.json"
+    ],
+    "readme_missing_accounting_terms": [],
+    "sitemap": {
+      "unique_url_count": 4893,
+      "url_count": 4893
+    }
+  },
+  "errors": [],
+  "package": "current-operations-resource-graph-github-source-2026-06-04-0602-utc",
+  "result": "pass",
+  "source_site": "https://packrift-operations-resource-graph.vercel.app/",
+  "validated_at": "2026-06-04T06:08:27.553135+00:00",
+  "warnings": []
+}

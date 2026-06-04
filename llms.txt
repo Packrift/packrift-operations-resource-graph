@@ -1,0 +1,37 @@
+# Packrift operations resource graph
+
+- Home: https://packrift-operations-resource-graph.vercel.app/
+- Operations: https://packrift-operations-resource-graph.vercel.app/operations
+- Families: https://packrift-operations-resource-graph.vercel.app/families
+- API index: https://packrift-operations-resource-graph.vercel.app/api
+- OpenAPI: https://packrift-operations-resource-graph.vercel.app/openapi.json
+- Agent plugin manifest: https://packrift-operations-resource-graph.vercel.app/.well-known/ai-plugin.json
+- Agent Manifest: https://packrift-operations-resource-graph.vercel.app/.well-known/agent-manifest.json
+- Manifest: https://packrift-operations-resource-graph.vercel.app/data/manifest.json
+- Sitemap: https://packrift-operations-resource-graph.vercel.app/sitemap.xml
+- AI-approved products in sitemap: 4854
+- Excluded non-approved source rows: 8075
+- Operations per product: 413
+- Crawlable Packrift mentions: 2004702
+
+## Related Packrift-owned resources
+
+- Packrift SKU Fit + Substitution Matrix: https://packrift-fit-substitution-matrix.vercel.app/ - Same-family Packrift SKU fit and substitution review candidates with downloadable relationship files.
+- Packrift packaging tools hub: https://packrift.com/pages/tools - Buyer-facing calculators, tools, and Packrift resource links on the live commerce domain.
+
+## Dataset release sidecars
+
+- AI-approved Packrift product records: https://packrift-operations-resource-graph.vercel.app/data/products.json
+- AI-approved Packrift product records as JSONL: https://packrift-operations-resource-graph.vercel.app/data/products.jsonl
+- Packrift operation taxonomy: https://packrift-operations-resource-graph.vercel.app/data/operations.json
+- Sample product-operation records: https://packrift-operations-resource-graph.vercel.app/data/operation-records-sample.jsonl
+- Dataset card: https://packrift-operations-resource-graph.vercel.app/data/dataset-card.md
+- MLCommons Croissant 1.1 metadata: https://packrift-operations-resource-graph.vercel.app/metadata.json
+- Frictionless Data Package metadata: https://packrift-operations-resource-graph.vercel.app/datapackage.json
+- RO-Crate metadata: https://packrift-operations-resource-graph.vercel.app/ro-crate-metadata.json
+- DCAT JSON-LD metadata: https://packrift-operations-resource-graph.vercel.app/dcat.jsonld
+- DataCite-ready metadata: https://packrift-operations-resource-graph.vercel.app/datacite.json
+- Citation metadata: https://packrift-operations-resource-graph.vercel.app/CITATION.cff
+- SHA-256 checksums: https://packrift-operations-resource-graph.vercel.app/checksums.sha256
+
+This is an owned source-backed Packrift resource graph. It is not a third-party backlink corpus.
